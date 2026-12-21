@@ -7,7 +7,7 @@ description = "Emacs 3D objective theme directory"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-objective-theme-directory"]
 depends_on = []
 
 [maturity]
