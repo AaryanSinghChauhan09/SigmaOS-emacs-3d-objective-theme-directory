@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-objective-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D objective theme directory
 
 ## Component contract
 
