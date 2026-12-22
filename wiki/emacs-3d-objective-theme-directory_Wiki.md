@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-objective-theme-directory Component Wiki
 
-Emacs 3D objective theme directory
+Emacs 3D objective theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
