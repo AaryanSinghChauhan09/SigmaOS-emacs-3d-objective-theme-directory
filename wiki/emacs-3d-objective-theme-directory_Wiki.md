@@ -4,7 +4,7 @@ Emacs 3D objective theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-objective-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
